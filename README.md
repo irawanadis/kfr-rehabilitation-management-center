@@ -1,0 +1,10 @@
+# KFR Rehabilitation Management Center
+
+Portal tatalaksana rehabilitasi KFR: 109 kondisi, 113 latihan, 61 modalitas dan intervensi, serta generator program rehabilitasi.
+
+**Alat bantu belajar dan penyusunan program.** Isi belum divalidasi oleh klinisi dan belum diuji pada pasien. Keputusan terapi tetap pada dokter penanggung jawab.
+
+- `index.html` memuat seluruh portal dan dapat dibuka tanpa internet setelah diunduh.
+- Tautan instrumen membuka [KFR Clinical Assessment & Scoring Center](https://github.com/irawanadis/kfr-assessment-center). Alamatnya dapat diubah di halaman **Tentang**.
+- Data pasien hanya disimpan di tab yang sedang dibuka dan tidak dikirim ke mana pun. Jangan menulis nama atau nomor rekam medis.
+- Sumber dosis dan nomor halaman buku ada di bagian **Referensi** tiap halaman.
