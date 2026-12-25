@@ -8,3 +8,4 @@ Portal tatalaksana rehabilitasi KFR: 109 kondisi, 113 latihan, 61 modalitas dan 
 - Tautan instrumen membuka [KFR Clinical Assessment & Scoring Center](https://github.com/irawanadis/kfr-assessment-center). Alamatnya dapat diubah di halaman **Tentang**.
 - Data pasien hanya disimpan di tab yang sedang dibuka dan tidak dikirim ke mana pun. Jangan menulis nama atau nomor rekam medis.
 - Sumber dosis dan nomor halaman buku ada di bagian **Referensi** tiap halaman.
+- Gambar latihan berbentuk 3D dan dapat diputar. Bila peramban tidak mendukung WebGL, portal menampilkan gambar 2D. Ilustrasi bersifat skematis. Mesin 3D: [Three.js](https://threejs.org) r128, lisensi MIT.
