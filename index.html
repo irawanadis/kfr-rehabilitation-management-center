@@ -129,6 +129,41 @@ footer{max-width:1160px;margin:0 auto;padding:10px 16px 34px;color:var(--tx3);fo
 .fwrap{display:flex;justify-content:center;background:var(--sf2);border-radius:14px;padding:10px;margin:10px 0 12px}#fc{display:block;max-width:100%;max-height:62vh;touch-action:none;cursor:crosshair;border-radius:6px}
 #fj{width:100%;border:1.5px solid var(--bds);border-radius:14px;background:var(--sf);color:var(--tx);font:inherit;font-size:16px;padding:10px;margin-bottom:10px}
 #fr:focus{outline:0}.quick{margin:16px 0 8px;padding-bottom:18px;border-bottom:1px solid var(--bd)}.art #pr,.art [data-print]{display:none}
+
+/* ponsel: huruf kecil dan jarak rapat. Kolom isian tetap 16px agar Safari iPhone tidak memperbesar halaman saat diketuk */
+@media screen and (max-width:699px){
+html{font-size:14px;scroll-padding-top:112px}body{font-size:13.5px;line-height:1.5}
+input,select,textarea,#fj{font-size:16px}
+h1{font-size:20px}h2{font-size:16px}h3{font-size:14.5px}h4{font-size:13.5px}
+p,ul,ol{margin:.3em 0}li{margin:.15em 0}
+main{padding:10px 10px 24px}.pn{padding:13px;border-radius:16px}
+.stack,.g2,.cols,.hero{gap:10px}main>.hd+*{margin-top:10px}.hd>*+*{margin-top:10px}.flt{gap:9px}
+.hdr{gap:8px 11px}.hdr>.ci{width:40px;height:40px;border-radius:11px}.hdr>.ci svg{width:25px;height:25px}.hdt p{margin-top:2px}
+.srch{min-height:44px;border-radius:13px;padding:0 12px;gap:8px}.srch input{min-height:42px}
+.two{gap:8px;margin-top:10px}.path{padding:11px 13px;gap:11px;border-radius:14px}.path svg{width:26px;height:26px}.path b{margin-bottom:1px}
+.lst{margin:5px -6px -6px}.lst:first-child{margin-top:-6px}.li{gap:11px;padding:6px;min-height:48px}.li:before{left:53px}.li>.ci,.tile .ci{width:36px;height:36px;border-radius:10px}.li>.ci svg,.tile .ci svg{width:22px;height:22px}
+.chips{gap:6px}.chip{min-height:36px;padding:3px 12px}.chips.scr{margin-left:-13px;margin-right:-13px;padding:2px 13px;scroll-padding:13px}
+.btn{min-height:44px;padding:6px 15px;border-radius:12px}.btn.s,.fgx .ctl .btn,.map3 .btn{min-height:38px;padding:3px 13px}.row{gap:8px}.fgx:has(.f3w.on) .ctl,.map3:has(.f3w.on) .ctl{gap:6px}
+.lb,.srcs .lb,.rq,.op{font-size:11px;padding:1px 6px}.rq,.op{padding:0}
+.note{padding:9px 11px;border-radius:12px}.fitt+.note,.note+.note{margin-top:7px}
+.tiles{gap:7px;grid-template-columns:repeat(auto-fill,minmax(min(100%,138px),1fr))}.tile{flex-direction:row;align-items:center;gap:8px;padding:8px;border-radius:13px}.tile>*{min-width:0}.tile{font-size:12px;letter-spacing:-.01em}.tile .ci{width:30px;height:30px;border-radius:9px}.tile .ci svg{width:19px;height:19px}.hd .row .btn{font-size:12px;padding:5px 10px}.opt small{font-size:11.5px}
+.rs tr:has(>td>.lb){display:flex;flex-wrap:wrap;align-items:center;column-gap:8px}.rs tr:has(>td>.lb)>:last-child{flex:1 0 100%}
+.grid{gap:8px}.grid:has(>.exc){grid-template-columns:1fr 1fr}.cd{padding:10px;gap:3px;border-radius:14px}.cd .fig,.cd .f3w{margin-bottom:2px}
+.spine{margin:10px 0}.spine ol{padding:3px}.spine button{min-height:40px;padding:3px 12px}.spine .thumb{top:3px;bottom:3px}.sec{scroll-margin-top:112px}.sec>h2{margin-bottom:6px}#phs{margin-bottom:10px}
+.kv>div{padding:6px 0}.kv dd{margin:0}
+.tw{margin:6px 0}th,td{padding:6px 8px}.fitt{margin:8px 0;border-radius:12px}tbody th{width:92px}
+.rs tr{padding:7px 0}.rs td,.rs th{padding:1px 0}.rs td[data-l]{display:grid;grid-template-columns:104px minmax(0,1fr);gap:8px}.rs td[data-l]:before{font-size:12px;line-height:1.65}
+details.iv{margin:6px 0;border-radius:12px}details.iv>summary{padding:9px 11px;min-height:44px;gap:9px}.ivb{padding:0 11px 11px}.gh{margin:12px 0 4px}
+.goals{gap:8px}.goals>div{padding:10px;border-radius:12px}.dtree .q{margin-bottom:7px}
+.stat{padding:11px 13px}.stat+h2,.stat+.note+h2{margin-top:14px}.fld{padding:10px 0}.fld .why{margin:1px 0 6px}.opts{gap:6px}.opt span{padding:4px 12px;border-radius:12px}.ck{gap:10px;padding:7px 0}.navb{margin-top:14px}.inp input,.inp select,textarea,.txt,.ky{min-height:44px}
+.plan section{padding:12px 0}.plan section>h2{margin-bottom:6px}.rx{margin-bottom:10px;padding:11px;border-radius:14px}.rxh{gap:8px}.tl>li{padding:7px 0}
+.fgx,.mfg,.plcs>*{padding:9px;border-radius:13px}.map3 .f3w canvas{max-width:270px}.map3 .regs{margin-top:2px}.hero .f3w canvas{max-width:300px}
+.mek h3{margin-top:13px}.mek .note{margin:7px 0 10px}.mst>li{padding:6px 0}.stg{gap:4px;margin:7px 0}.stg button{min-height:40px;padding:5px 10px}.stg .no{width:22px;height:22px}
+.rp{font-size:13px;line-height:1.5}.rp h3{font-size:14.5px}.refs{font-size:12.5px}
+.bot .nv{min-height:46px;font-size:11px;padding:4px 2px}.bot .nv svg{width:22px;height:22px}.brand{font-size:11.5px}body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}footer{padding:6px 10px 20px}
+.plan .kv>div:not(:has(ul,ol,p)){display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:10px}
+}
+@media screen and (max-width:379px){.brand{font-size:10.5px;gap:6px}.brand svg{width:30px;height:30px}.top .ib:not(.lng){width:34px}}
 </style>
 </head>
 <body>
